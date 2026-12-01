@@ -13,7 +13,7 @@
 
 ## Voice agent stack
 
-- Claude API docs (Anthropic): https://docs.claude.com/
+- Claude API docs (Anthropic): https://platform.claude.com/docs/en/home
 - Deepgram docs (speech to text): https://developers.deepgram.com/
 - ElevenLabs docs (text to speech): https://elevenlabs.io/docs
 - Telnyx developer docs (phone line and media streaming): https://developers.telnyx.com/
