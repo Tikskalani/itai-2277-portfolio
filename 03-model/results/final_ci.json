@@ -1,0 +1,24 @@
+{
+  "hybrid_v2": {
+    "recall_ci95": [
+      0.884,
+      1.0
+    ],
+    "precision_ci95": [
+      0.514,
+      0.742
+    ]
+  },
+  "mcnemar_rule_vs_hybrid_v2": {
+    "only_first_right": 19,
+    "only_second_right": 15,
+    "p": 0.6076
+  },
+  "missed_by_final": [
+    "Creo que el tanque de propano tiene una fuga",
+    "My daughter can't breathe and the heater has been on all night"
+  ],
+  "missed_by_rule_caught_by_final": 15,
+  "rule_false_alarms_kept": 5,
+  "model_only_false_alarms": 19
+}

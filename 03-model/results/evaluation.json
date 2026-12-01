@@ -1,0 +1,412 @@
+{
+  "selection": "hybrid: rule OR ensemble (chosen on validation PR-AUC; threshold for 95% validation recall)",
+  "test_id": {
+    "n": 54,
+    "positives": 34,
+    "systems": {
+      "majority": {
+        "recall": 1.0,
+        "precision": 0.63,
+        "f1": 0.773,
+        "f2": 0.895,
+        "missed": 0,
+        "false_alarms": 20,
+        "tp": 34,
+        "tn": 0
+      },
+      "rule": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "f2": 1.0,
+        "missed": 0,
+        "false_alarms": 0,
+        "tp": 34,
+        "tn": 20
+      },
+      "tfidf_lr": {
+        "recall": 0.882,
+        "precision": 0.769,
+        "f1": 0.822,
+        "f2": 0.857,
+        "missed": 4,
+        "false_alarms": 9,
+        "tp": 30,
+        "tn": 11,
+        "pr_auc": 0.887
+      },
+      "tfidf_svm": {
+        "recall": 0.882,
+        "precision": 0.732,
+        "f1": 0.8,
+        "f2": 0.847,
+        "missed": 4,
+        "false_alarms": 11,
+        "tp": 30,
+        "tn": 9,
+        "pr_auc": 0.865
+      },
+      "tfidf_nb": {
+        "recall": 0.912,
+        "precision": 0.738,
+        "f1": 0.816,
+        "f2": 0.871,
+        "missed": 3,
+        "false_alarms": 11,
+        "tp": 31,
+        "tn": 9,
+        "pr_auc": 0.902
+      },
+      "embed_lr": {
+        "recall": 1.0,
+        "precision": 0.68,
+        "f1": 0.81,
+        "f2": 0.914,
+        "missed": 0,
+        "false_alarms": 16,
+        "tp": 34,
+        "tn": 4,
+        "pr_auc": 0.976
+      },
+      "ensemble": {
+        "recall": 1.0,
+        "precision": 0.773,
+        "f1": 0.872,
+        "f2": 0.944,
+        "missed": 0,
+        "false_alarms": 10,
+        "tp": 34,
+        "tn": 10,
+        "pr_auc": 0.952
+      },
+      "hybrid: rule OR ensemble": {
+        "recall": 1.0,
+        "precision": 0.773,
+        "f1": 0.872,
+        "f2": 0.944,
+        "missed": 0,
+        "false_alarms": 10,
+        "tp": 34,
+        "tn": 10,
+        "pr_auc": 1.0
+      }
+    }
+  },
+  "challenge": {
+    "n": 92,
+    "positives": 43,
+    "systems": {
+      "majority": {
+        "recall": 1.0,
+        "precision": 0.467,
+        "f1": 0.637,
+        "f2": 0.814,
+        "missed": 0,
+        "false_alarms": 49,
+        "tp": 43,
+        "tn": 0
+      },
+      "rule": {
+        "recall": 0.605,
+        "precision": 0.839,
+        "f1": 0.703,
+        "f2": 0.64,
+        "missed": 17,
+        "false_alarms": 5,
+        "tp": 26,
+        "tn": 44
+      },
+      "tfidf_lr": {
+        "recall": 0.93,
+        "precision": 0.69,
+        "f1": 0.792,
+        "f2": 0.87,
+        "missed": 3,
+        "false_alarms": 18,
+        "tp": 40,
+        "tn": 31,
+        "pr_auc": 0.82
+      },
+      "tfidf_svm": {
+        "recall": 0.93,
+        "precision": 0.667,
+        "f1": 0.777,
+        "f2": 0.862,
+        "missed": 3,
+        "false_alarms": 20,
+        "tp": 40,
+        "tn": 29,
+        "pr_auc": 0.802
+      },
+      "tfidf_nb": {
+        "recall": 0.93,
+        "precision": 0.667,
+        "f1": 0.777,
+        "f2": 0.862,
+        "missed": 3,
+        "false_alarms": 20,
+        "tp": 40,
+        "tn": 29,
+        "pr_auc": 0.786
+      },
+      "embed_lr": {
+        "recall": 0.977,
+        "precision": 0.525,
+        "f1": 0.683,
+        "f2": 0.833,
+        "missed": 1,
+        "false_alarms": 38,
+        "tp": 42,
+        "tn": 11,
+        "pr_auc": 0.863
+      },
+      "ensemble": {
+        "recall": 1.0,
+        "precision": 0.672,
+        "f1": 0.804,
+        "f2": 0.911,
+        "missed": 0,
+        "false_alarms": 21,
+        "tp": 43,
+        "tn": 28,
+        "pr_auc": 0.854
+      },
+      "hybrid: rule OR ensemble": {
+        "recall": 1.0,
+        "precision": 0.662,
+        "f1": 0.796,
+        "f2": 0.907,
+        "missed": 0,
+        "false_alarms": 22,
+        "tp": 43,
+        "tn": 27,
+        "pr_auc": 0.821
+      }
+    },
+    "bootstrap": {
+      "rule": {
+        "recall_ci95": [
+          0.454,
+          0.75
+        ],
+        "precision_ci95": [
+          0.7,
+          0.963
+        ]
+      },
+      "ensemble": {
+        "recall_ci95": [
+          1.0,
+          1.0
+        ],
+        "precision_ci95": [
+          0.552,
+          0.781
+        ]
+      },
+      "hybrid: rule OR ensemble": {
+        "recall_ci95": [
+          1.0,
+          1.0
+        ],
+        "precision_ci95": [
+          0.544,
+          0.773
+        ]
+      }
+    },
+    "mcnemar_rule_vs_hybrid": {
+      "only_first_right": 17,
+      "only_second_right": 17,
+      "p": 1.0
+    },
+    "by_category": {
+      "claim": {
+        "n": 6,
+        "rule_correct": 6,
+        "final_correct": 6
+      },
+      "co": {
+        "n": 7,
+        "rule_correct": 5,
+        "final_correct": 7
+      },
+      "fire": {
+        "n": 10,
+        "rule_correct": 7,
+        "final_correct": 10
+      },
+      "gas": {
+        "n": 10,
+        "rule_correct": 2,
+        "final_correct": 10
+      },
+      "hard_negative": {
+        "n": 30,
+        "rule_correct": 25,
+        "final_correct": 13
+      },
+      "person": {
+        "n": 10,
+        "rule_correct": 6,
+        "final_correct": 10
+      },
+      "routine": {
+        "n": 19,
+        "rule_correct": 19,
+        "final_correct": 14
+      }
+    },
+    "by_language": {
+      "en": {
+        "n": 69,
+        "rule_correct": 52,
+        "final_correct": 54
+      },
+      "es": {
+        "n": 23,
+        "rule_correct": 18,
+        "final_correct": 16
+      }
+    }
+  },
+  "top_words": {
+    "toward_emergency": [
+      [
+        "smell",
+        3.22
+      ],
+      [
+        "huele",
+        3.05
+      ],
+      [
+        "in the",
+        2.99
+      ],
+      [
+        "co",
+        2.96
+      ],
+      [
+        "there",
+        2.95
+      ],
+      [
+        "alarm",
+        2.84
+      ],
+      [
+        "in",
+        2.78
+      ],
+      [
+        "la",
+        2.71
+      ],
+      [
+        "and",
+        2.52
+      ],
+      [
+        "beeping",
+        2.43
+      ],
+      [
+        "an emergency",
+        2.37
+      ],
+      [
+        "coming",
+        2.27
+      ],
+      [
+        "as",
+        2.26
+      ],
+      [
+        "as an",
+        2.26
+      ],
+      [
+        "next",
+        2.26
+      ]
+    ],
+    "toward_routine": [
+      [
+        "to",
+        -5.65
+      ],
+      [
+        "thermostat",
+        -4.88
+      ],
+      [
+        "needs",
+        -3.76
+      ],
+      [
+        "isn",
+        -3.55
+      ],
+      [
+        "last",
+        -3.14
+      ],
+      [
+        "return is",
+        -2.99
+      ],
+      [
+        "pita creo",
+        -2.86
+      ],
+      [
+        "thermostat is",
+        -2.75
+      ],
+      [
+        "just",
+        -2.72
+      ],
+      [
+        "won",
+        -2.72
+      ],
+      [
+        "cooling",
+        -2.6
+      ],
+      [
+        "air",
+        -2.54
+      ],
+      [
+        "sparks",
+        -2.5
+      ],
+      [
+        "low",
+        -2.39
+      ],
+      [
+        "furnace won",
+        -2.38
+      ]
+    ]
+  },
+  "latency_ms_per_sentence": {
+    "tfidf_lr": 0.57,
+    "tfidf_svm": 2.23,
+    "tfidf_nb": 0.61,
+    "embed_lr": 9.39,
+    "embedding_uncached": 33.55
+  },
+  "model_files_kb": {
+    "embed_lr.joblib": 2.3,
+    "tfidf_lr.joblib": 53.5,
+    "tfidf_nb.joblib": 108.0,
+    "tfidf_svm.joblib": 82.3
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "latency": {
+    "features": [
+      "user_words",
+      "user_has_digits",
+      "user_is_question",
+      "prev_agent_words",
+      "reply_index",
+      "eager",
+      "scripted_path",
+      "spanish",
+      "language_unknown",
+      "caller_other",
+      "after_hours",
+      "period_P2_pilot",
+      "period_P3_october"
+    ],
+    "splits": {
+      "split_random": {
+        "turns": {
+          "train": 237,
+          "val": 35,
+          "test": 24
+        },
+        "calls": {
+          "train": 40,
+          "val": 7,
+          "test": 7
+        },
+        "majority_class": {
+          "val": {
+            "n": 35,
+            "positive_rate": 0.343,
+            "balanced_accuracy": 0.5,
+            "f1_over_target": 0.0,
+            "brier": 0.343,
+            "roc_auc": 0.5
+          },
+          "test": {
+            "n": 24,
+            "positive_rate": 0.417,
+            "balanced_accuracy": 0.5,
+            "f1_over_target": 0.0,
+            "brier": 0.417,
+            "roc_auc": 0.5
+          }
+        },
+        "logistic_regression": {
+          "val": {
+            "n": 35,
+            "positive_rate": 0.343,
+            "balanced_accuracy": 0.654,
+            "f1_over_target": 0.595,
+            "brier": 0.283,
+            "roc_auc": 0.612
+          },
+          "test": {
+            "n": 24,
+            "positive_rate": 0.417,
+            "balanced_accuracy": 0.579,
+            "f1_over_target": 0.4,
+            "brier": 0.226,
+            "roc_auc": 0.657
+          }
+        },
+        "random_forest": {
+          "val": {
+            "n": 35,
+            "positive_rate": 0.343,
+            "balanced_accuracy": 0.551,
+            "f1_over_target": 0.485,
+            "brier": 0.262,
+            "roc_auc": 0.598
+          },
+          "test": {
+            "n": 24,
+            "positive_rate": 0.417,
+            "balanced_accuracy": 0.657,
+            "f1_over_target": 0.6,
+            "brier": 0.221,
+            "roc_auc": 0.786
+          }
+        },
+        "diagnostic_asr_endpoint_only": {
+          "val": {
+            "n": 35,
+            "positive_rate": 0.343,
+            "balanced_accuracy": 0.598,
+            "f1_over_target": 0.48,
+            "brier": 0.22,
+            "roc_auc": 0.668
+          },
+          "test": {
+            "n": 24,
+            "positive_rate": 0.417,
+            "balanced_accuracy": 0.8,
+            "f1_over_target": 0.75,
+            "brier": 0.171,
+            "roc_auc": 0.771
+          }
+        },
+        "turn_ms_mae": {
+          "median_constant": {
+            "val": 365.9,
+            "test": 372.8
+          },
+          "ridge": {
+            "val": 482.0,
+            "test": 344.5
+          }
+        },
+        "rf_feature_importance": {
+          "reply_index": 0.271,
+          "prev_agent_words": 0.233,
+          "user_words": 0.129,
+          "spanish": 0.099,
+          "period_P3_october": 0.056,
+          "after_hours": 0.046,
+          "eager": 0.04,
+          "language_unknown": 0.038,
+          "period_P2_pilot": 0.033,
+          "caller_other": 0.024,
+          "user_has_digits": 0.015,
+          "scripted_path": 0.013,
+          "user_is_question": 0.002
+        }
+      },
+      "split_time": {
+        "turns": {
+          "train": 198,
+          "val": 37,
+          "test": 61
+        },
+        "calls": {
+          "train": 38,
+          "val": 7,
+          "test": 9
+        },
+        "majority_class": {
+          "val": {
+            "n": 37,
+            "positive_rate": 0.595,
+            "balanced_accuracy": 0.5,
+            "f1_over_target": 0.0,
+            "brier": 0.595,
+            "roc_auc": 0.5
+          },
+          "test": {
+            "n": 61,
+            "positive_rate": 0.492,
+            "balanced_accuracy": 0.5,
+            "f1_over_target": 0.0,
+            "brier": 0.492,
+            "roc_auc": 0.5
+          }
+        },
+        "logistic_regression": {
+          "val": {
+            "n": 37,
+            "positive_rate": 0.595,
+            "balanced_accuracy": 0.426,
+            "f1_over_target": 0.389,
+            "brier": 0.287,
+            "roc_auc": 0.394
+          },
+          "test": {
+            "n": 61,
+            "positive_rate": 0.492,
+            "balanced_accuracy": 0.534,
+            "f1_over_target": 0.222,
+            "brier": 0.264,
+            "roc_auc": 0.673
+          }
+        },
+        "random_forest": {
+          "val": {
+            "n": 37,
+            "positive_rate": 0.595,
+            "balanced_accuracy": 0.426,
+            "f1_over_target": 0.389,
+            "brier": 0.266,
+            "roc_auc": 0.467
+          },
+          "test": {
+            "n": 61,
+            "positive_rate": 0.492,
+            "balanced_accuracy": 0.555,
+            "f1_over_target": 0.471,
+            "brier": 0.232,
+            "roc_auc": 0.66
+          }
+        },
+        "diagnostic_asr_endpoint_only": {
+          "val": {
+            "n": 37,
+            "positive_rate": 0.595,
+            "balanced_accuracy": 0.611,
+            "f1_over_target": 0.778,
+            "brier": 0.197,
+            "roc_auc": 0.803
+          },
+          "test": {
+            "n": 61,
+            "positive_rate": 0.492,
+            "balanced_accuracy": 0.774,
+            "f1_over_target": 0.811,
+            "brier": 0.179,
+            "roc_auc": 0.89
+          }
+        },
+        "turn_ms_mae": {
+          "median_constant": {
+            "val": 383.0,
+            "test": 362.1
+          },
+          "ridge": {
+            "val": 412.0,
+            "test": 367.8
+          }
+        }
+      }
+    }
+  },
+  "hazard": {
+    "n": 146,
+    "split_sizes": {
+      "train": 102,
+      "val": 22,
+      "test": 22
+    },
+    "majority_class_test": {
+      "n": 22,
+      "recall": 1.0,
+      "precision": 0.682,
+      "f1": 0.811,
+      "missed_emergencies": 0,
+      "false_alarms": 7
+    },
+    "rule_all": {
+      "n": 146,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "missed_emergencies": 0,
+      "false_alarms": 0
+    },
+    "rule_test": {
+      "n": 22,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "missed_emergencies": 0,
+      "false_alarms": 0
+    },
+    "tfidf_lr_val": {
+      "n": 22,
+      "recall": 1.0,
+      "precision": 0.75,
+      "f1": 0.857,
+      "missed_emergencies": 0,
+      "false_alarms": 5
+    },
+    "tfidf_lr_test": {
+      "n": 22,
+      "recall": 0.733,
+      "precision": 0.688,
+      "f1": 0.71,
+      "missed_emergencies": 4,
+      "false_alarms": 5
+    },
+    "tfidf_lr_cv5": {
+      "n": 146,
+      "recall": 0.838,
+      "precision": 0.776,
+      "f1": 0.806,
+      "missed_emergencies": 16,
+      "false_alarms": 24
+    },
+    "tfidf_lr_cv5_missed_examples": [
+      "The wiring next to the pilot light is sparking",
+      "There are sparks shooting out by the igniter and smoke",
+      "Please help, my husband just collapsed near the furnace",
+      "My wife's not breathing",
+      "My mom is unresponsive",
+      "Mi esposo no respira",
+      "We have a gas leak I think, the stove knob was left on",
+      "The CO detector chirps every minute even though I changed the battery yesterday"
+    ],
+    "rule_note": "The rule was written against these sentences: its score is in-sample, not a generalisation estimate."
+  }
+}

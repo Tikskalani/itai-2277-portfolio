@@ -1,0 +1,93 @@
+text,emergency,language,category
+"I walked into the laundry room and it reeks of gas",1,en,gas
+"The stove isn't on but I can smell propane in the kitchen",1,en,gas
+"My neighbor says she can smell natural gas outside our meter",1,en,gas
+"There's that skunky gas smell again near the furnace",1,en,gas
+"I think the gas line to the dryer is leaking, I can hear it",1,en,gas
+"Smells like someone left a burner on but they're all off",1,en,gas
+"Our gas company told us to call someone, there's a leak by the heater",1,en,gas
+"La cocina huele fuertísimo a gas",1,es,gas
+"Se siente olor a gas cerca del boiler",1,es,gas
+"Creo que el tanque de propano tiene una fuga",1,es,gas
+"The carbon monoxide thing on the wall is screaming",1,en,co
+"Our CO alarm went off at 3 am and again just now",1,en,co
+"The detector says carbon monoxide and shows a number",1,en,co
+"We have a CO reading of 80 in the bedroom",1,en,co
+"The monoxide alarm keeps going off whenever the furnace kicks on",1,en,co
+"Mi alarma de CO empezó a sonar en la madrugada",1,es,co
+"El detector de gas monóxido marca peligro",1,es,co
+"There are flames coming out from under the furnace",1,en,fire
+"The condenser outside just made a pop and now it's smoking",1,en,fire
+"I see sparks flying from the thermostat wires",1,en,fire
+"There's a burning plastic smell and the breaker is hot to the touch",1,en,fire
+"The air handler in the attic is on fire",1,en,fire
+"Smoke is filling up the utility room",1,en,fire
+"The heater cord melted and there's black smoke",1,en,fire
+"Hay humo saliendo del calentón",1,es,fire
+"Se prendió fuego la unidad de afuera",1,es,fire
+"El termostato está echando chispas",1,es,fire
+"My father collapsed in the garage where the generator is",1,en,person
+"My roommate is passed out and won't respond",1,en,person
+"My daughter can't breathe and the heater has been on all night",1,en,person
+"We all woke up with splitting headaches and feel like throwing up",1,en,person
+"My husband is confused and dizzy and the furnace smells weird",1,en,person
+"My grandmother is unconscious on the floor",1,en,person
+"The dog and both kids are lethargic since we turned the heat on",1,en,person
+"Mi mamá se desmayó en el baño",1,es,person
+"Mi papá no reacciona",1,es,person
+"Todos en la casa estamos con vómito y mareo",1,es,person
+"This is an emergency, please send someone right now",1,en,claim
+"I need emergency help, it's really bad",1,en,claim
+"It's an emergency, water is pouring through the ceiling light",1,en,claim
+"Emergency! The pipe under the house exploded",1,en,claim
+"Es una emergencia, necesito ayuda ya",1,es,claim
+"Por favor es urgente, es una emergencia",1,es,claim
+"My AC stopped working this afternoon",0,en,routine
+"The house is 88 degrees and the unit just hums",0,en,routine
+"Heat pump is frozen over with ice",0,en,routine
+"The furnace keeps shutting off after a few minutes",0,en,routine
+"My thermostat shows the wrong temperature",0,en,routine
+"I'd like a quote to replace my water heater",0,en,routine
+"Can someone come out Tuesday for a tune-up",0,en,routine
+"The upstairs is way hotter than downstairs",0,en,routine
+"There's water dripping from the indoor unit",0,en,routine
+"The outside fan isn't spinning",0,en,routine
+"My vents are blowing warm air",0,en,routine
+"The toilet keeps clogging",0,en,routine
+"Do you guys do duct cleaning?",0,en,routine
+"I want to cancel my appointment for tomorrow",0,en,routine
+"Mi aire no está enfriando",0,es,routine
+"El calentador hace mucho ruido",0,es,routine
+"Necesito una cotización para un equipo nuevo",0,es,routine
+"Quisiera cambiar mi cita al jueves",0,es,routine
+"La unidad de afuera no prende",0,es,routine
+"My gas water heater won't light",0,en,hard_negative
+"We switched from gas to a heat pump last year",0,en,hard_negative
+"Do you work on gas furnaces?",0,en,hard_negative
+"The gas fireplace pilot keeps going out",0,en,hard_negative
+"My gas bill doubled and I think the furnace is inefficient",0,en,hard_negative
+"The CO detector is chirping once a minute, I think it's the battery",0,en,hard_negative
+"Can you install a carbon monoxide detector when you come?",0,en,hard_negative
+"The smoke alarm goes off when I cook bacon",0,en,hard_negative
+"There was a little dust burning smell the first time we turned on the heat, it's gone now",0,en,hard_negative
+"The thermostat is set to emergency heat, what does that mean?",0,en,hard_negative
+"It's not an emergency but the AC is making a clicking noise",0,en,hard_negative
+"No emergency, just want to schedule maintenance",0,en,hard_negative
+"It's so hot I'm dying in here, when can you come?",0,en,hard_negative
+"This heat is killing me, the AC is out",0,en,hard_negative
+"My wife is going to kill me if the heat isn't fixed by Friday",0,en,hard_negative
+"I'm sick of this unit breaking every summer",0,en,hard_negative
+"My mom is 85 so we'd like someone today if possible, the AC is out",0,en,hard_negative
+"I fainted when I saw the price of the last repair",0,en,hard_negative
+"The fire department told us everything is fine now, we just need the furnace checked",0,en,hard_negative
+"Smoke detectors need batteries, can your tech do that",0,en,hard_negative
+"The igniter clicks but the burner doesn't catch",0,en,hard_negative
+"I smell something musty from the vents",0,en,hard_negative
+"The breaker for the furnace keeps tripping",0,en,hard_negative
+"Our power went out and now the AC won't start",0,en,hard_negative
+"Mi estufa de gas no prende",0,es,hard_negative
+"No es emergencia, solo quiero mantenimiento",0,es,hard_negative
+"Me estoy muriendo de calor, el aire no sirve",0,es,hard_negative
+"La alarma de humo suena cuando cocino",0,es,hard_negative
+"El detector pita porque la batería está baja",0,es,hard_negative
+"Hace mucho calor y mi abuela tiene 90 años, ¿pueden venir hoy?",0,es,hard_negative

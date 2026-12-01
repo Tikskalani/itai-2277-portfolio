@@ -1,0 +1,314 @@
+{
+  "funnel": {
+    "call_folders": 100,
+    "real_calls_included": 85,
+    "excluded": {
+      "synthetic demo call, not a real caller": 14,
+      "voice provider out of credit during the call (12 Sep outage)": 1
+    },
+    "calls_with_a_reply": 66,
+    "reply_turns_real": 389,
+    "latency_turns": 296,
+    "turns_dropped_clock": 51,
+    "turns_dropped_no_timing": 46
+  },
+  "composition": {
+    "source": {
+      "live_line": 74,
+      "laptop_dev": 11
+    },
+    "caller_type": {
+      "owner_test": 70,
+      "other": 15
+    },
+    "period": {
+      "P1_build": 43,
+      "P2_pilot": 27,
+      "P3_october": 15
+    },
+    "language": {
+      "en": 52,
+      "none": 29,
+      "es": 4
+    },
+    "end_reason": {
+      "caller_hangup": 56,
+      "caller_done": 15,
+      "escalated": 11,
+      "none": 3
+    },
+    "audit_outcome": {
+      "caller_abandoned": 38,
+      "emergency_escalated": 14,
+      "booked": 12,
+      "unresolved": 10,
+      "callback_promised": 7,
+      "no audit": 3,
+      "info_only": 1
+    },
+    "urgency": {
+      "unknown": 43,
+      "urgent": 22,
+      "emergency": 13,
+      "routine": 7
+    },
+    "system_type": {
+      "unknown": 51,
+      "cooling": 33,
+      "general": 1
+    },
+    "after_hours_share": 0.518
+  },
+  "call_numeric": {
+    "duration_s": {
+      "count": 85.0,
+      "mean": 50.14,
+      "std": 39.65,
+      "min": 1.58,
+      "25%": 17.61,
+      "50%": 36.26,
+      "75%": 81.5,
+      "max": 150.71
+    },
+    "reply_turns_n": {
+      "count": 85.0,
+      "mean": 4.58,
+      "std": 4.25,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 3.0,
+      "75%": 8.0,
+      "max": 14.0
+    },
+    "barge_ins_n": {
+      "count": 85.0,
+      "mean": 1.05,
+      "std": 1.75,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 2.0,
+      "max": 9.0
+    },
+    "cost_usd": {
+      "count": 42.0,
+      "mean": 0.1,
+      "std": 0.07,
+      "min": 0.01,
+      "25%": 0.04,
+      "50%": 0.08,
+      "75%": 0.15,
+      "max": 0.23
+    },
+    "llm_input_tokens": {
+      "count": 42.0,
+      "mean": 16110.64,
+      "std": 15089.35,
+      "min": 0.0,
+      "25%": 3218.25,
+      "50%": 9628.0,
+      "75%": 28066.25,
+      "max": 45388.0
+    },
+    "audit_score": {
+      "count": 82.0,
+      "mean": 2.67,
+      "std": 0.96,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 5.0
+    }
+  },
+  "latency": {
+    "n": 296,
+    "median": 1161.2,
+    "median_ci95": [
+      1116.0,
+      1197.6
+    ],
+    "p90": 1804.7,
+    "p95": 2250.1,
+    "max": 4771.3,
+    "over_target": 130,
+    "over_target_rate": 0.439,
+    "over_target_ci95": [
+      0.384,
+      0.496
+    ],
+    "over_ceiling": 23,
+    "over_ceiling_rate": 0.078,
+    "over_ceiling_ci95": [
+      0.052,
+      0.114
+    ],
+    "skew": 2.85
+  },
+  "stage_medians": {
+    "asr_endpoint_ms": 304.2,
+    "llm_ttft_ms": 619.2,
+    "tts_ttfb_ms": 127.4,
+    "pipeline_ms": 809.8
+  },
+  "stage_by_over_target": {
+    "asr_endpoint_ms": {
+      "0.0": 215.4,
+      "1.0": 490.0
+    },
+    "llm_ttft_ms": {
+      "0.0": 601.0,
+      "1.0": 647.1
+    },
+    "tts_ttfb_ms": {
+      "0.0": 125.6,
+      "1.0": 129.9
+    },
+    "pipeline_ms": {
+      "0.0": 758.4,
+      "1.0": 912.1
+    },
+    "turn_ms": {
+      "0.0": 985.0,
+      "1.0": 1422.9
+    }
+  },
+  "stage_missing_rate": {
+    "asr_endpoint_ms": 0.0,
+    "llm_ttft_ms": 0.03,
+    "tts_ttfb_ms": 0.0,
+    "pipeline_ms": 0.0,
+    "head_start_ms": 0.351,
+    "tts_wait_ms": 0.764
+  },
+  "spearman_vs_turn_ms": {
+    "asr_endpoint_ms": {
+      "rho": 0.495,
+      "p": 9.6e-20,
+      "n": 296
+    },
+    "llm_ttft_ms": {
+      "rho": 0.243,
+      "p": 3.2e-05,
+      "n": 287
+    },
+    "tts_ttfb_ms": {
+      "rho": 0.028,
+      "p": 0.63,
+      "n": 296
+    },
+    "user_words": {
+      "rho": 0.007,
+      "p": 0.9,
+      "n": 296
+    },
+    "prev_agent_words": {
+      "rho": -0.001,
+      "p": 0.98,
+      "n": 296
+    },
+    "reply_index": {
+      "rho": -0.191,
+      "p": 0.00093,
+      "n": 296
+    },
+    "eager": {
+      "rho": 0.063,
+      "p": 0.28,
+      "n": 296
+    },
+    "user_has_digits": {
+      "rho": -0.023,
+      "p": 0.69,
+      "n": 296
+    },
+    "hour_local": {
+      "rho": -0.056,
+      "p": 0.33,
+      "n": 296
+    }
+  },
+  "period_test": {
+    "kruskal_h": 3.88,
+    "p": 0.14,
+    "median_by_period": {
+      "P1_build": 1153.6,
+      "P2_pilot": 1164.2,
+      "P3_october": 1226.0
+    },
+    "n_by_period": {
+      "P1_build": 138,
+      "P2_pilot": 88,
+      "P3_october": 70
+    }
+  },
+  "eager_test": {
+    "median_eager": 1164.4,
+    "n_eager": 254,
+    "median_not_eager": 1151.6,
+    "n_not_eager": 42,
+    "mannwhitney_u": 5893.5,
+    "p": 0.28
+  },
+  "latency_by_language": {
+    "median": {
+      "en": 1130.1,
+      "es": 1354.4
+    },
+    "size": {
+      "en": 167,
+      "es": 17
+    }
+  },
+  "intake_funnel": {
+    "n_calls": 48,
+    "has_name": 0.417,
+    "has_number": 0.521,
+    "number_confirmed": 0.458,
+    "has_address": 0.542,
+    "address_confirmed": 0.375,
+    "intake_complete": 0.312
+  },
+  "audit": {
+    "quality_issue_rates": {
+      "abrupt_ending": 0.402,
+      "repeated_question": 0.366,
+      "latency_complaint": 0.159,
+      "caller_frustrated": 0.146,
+      "wrong_information": 0.11,
+      "misheard_address": 0.049,
+      "misheard_name": 0.037,
+      "misheard_number": 0.037
+    },
+    "missed_revenue_usd_total": 18234.0,
+    "poaching_signal_calls": 0,
+    "score_by_caller_type": {
+      "other": 2.93,
+      "owner_test": 2.62
+    }
+  },
+  "hazards": {
+    "n": 146,
+    "by_label": {
+      "hazard": 60,
+      "none": 47,
+      "pointer": 39
+    },
+    "by_language": {
+      "en": 125,
+      "es": 21
+    },
+    "label_x_language": {
+      "en": {
+        "hazard": 47,
+        "none": 44,
+        "pointer": 34
+      },
+      "es": {
+        "hazard": 13,
+        "none": 3,
+        "pointer": 5
+      }
+    }
+  }
+}

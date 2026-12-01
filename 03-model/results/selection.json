@@ -1,0 +1,56 @@
+{
+  "split_sizes": {
+    "train": 249,
+    "val": 54,
+    "test": 54
+  },
+  "models": {
+    "tfidf_lr": {
+      "params": {
+        "features": "word_1_2",
+        "C": 32
+      },
+      "cv_pr_auc": 0.939,
+      "val_pr_auc": 0.954,
+      "threshold": 0.45,
+      "refit_seconds": 0.014
+    },
+    "tfidf_svm": {
+      "params": {
+        "features": "word_1_2",
+        "C": 2
+      },
+      "cv_pr_auc": 0.9395,
+      "val_pr_auc": 0.9537,
+      "threshold": 0.42,
+      "refit_seconds": 0.025
+    },
+    "tfidf_nb": {
+      "params": {
+        "features": "word_1_2",
+        "alpha": 0.1
+      },
+      "cv_pr_auc": 0.9358,
+      "val_pr_auc": 0.9584,
+      "threshold": 0.27,
+      "refit_seconds": 0.009
+    },
+    "embed_lr": {
+      "params": {
+        "C": 16
+      },
+      "cv_pr_auc": 0.9509,
+      "val_pr_auc": 0.9553,
+      "threshold": 0.06,
+      "refit_seconds": 0.021
+    },
+    "ensemble": {
+      "members": [
+        "tfidf_lr",
+        "embed_lr"
+      ],
+      "val_pr_auc": 0.9606,
+      "threshold": 0.34
+    }
+  }
+}

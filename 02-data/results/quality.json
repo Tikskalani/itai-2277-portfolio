@@ -1,0 +1,57 @@
+{
+  "calls_missing": {
+    "language": 0.341,
+    "end_reason": 0.035,
+    "cost_usd": 0.506,
+    "llm_input_tokens": 0.506,
+    "audit_outcome": 0.035,
+    "audit_score": 0.035,
+    "clock_gap_s": 0.0,
+    "prompt_version": 0.471
+  },
+  "turns_missing": {
+    "turn_ms": 0.118,
+    "asr_endpoint_ms": 0.015,
+    "llm_ttft_ms": 0.064,
+    "tts_ttfb_ms": 0.105,
+    "head_start_ms": 0.386,
+    "tts_wait_ms": 0.812
+  },
+  "log_counts": {
+    "excluded": 15,
+    "missing_file": 6,
+    "no_audit": 4
+  },
+  "clock_suspect_calls_real": 8,
+  "zero_reply_calls": 19,
+  "turn_ms_null_by_period": {
+    "P1_build": 26,
+    "P2_pilot": 13,
+    "P3_october": 7
+  },
+  "split_calls": {
+    "split_random": {
+      "train": 47,
+      "none": 34,
+      "val": 10,
+      "test": 9
+    },
+    "split_time": {
+      "train": 47,
+      "none": 34,
+      "val": 10,
+      "test": 9
+    }
+  },
+  "rows": {
+    "calls": 100,
+    "turns": 441,
+    "calls_cols": 60,
+    "turns_cols": 34
+  },
+  "owner_share_real": 0.824,
+  "date_range": [
+    "2026-09-02",
+    "2026-10-04"
+  ]
+}

@@ -1,0 +1,26 @@
+call_key,level,action,detail
+a4911bd9256b,call,missing_file,intake.json
+1b03a9e7b6a5,call,missing_file,intake.json
+5e9ea09365da,call,missing_file,intake.json
+b7aa371da48c,call,excluded,"synthetic demo call, not a real caller"
+e3067cd13e35,call,missing_file,intake.json
+07722c9c0806,call,missing_file,intake.json
+b0dd40529036,call,excluded,"synthetic demo call, not a real caller"
+1c8b0a016609,call,excluded,"synthetic demo call, not a real caller"
+1287994a3607,call,excluded,"synthetic demo call, not a real caller"
+ea402e4ce249,call,excluded,"synthetic demo call, not a real caller"
+d09a1aad51c1,call,no_audit,audit.json absent
+d09a1aad51c1,call,missing_file,turns.jsonl
+d09a1aad51c1,call,excluded,"synthetic demo call, not a real caller"
+5b28aceb8ae8,call,excluded,"synthetic demo call, not a real caller"
+00d05e6774ec,call,no_audit,audit.json absent
+ae720986108c,call,no_audit,audit.json absent
+aeeddc112732,call,no_audit,audit.json absent
+dae3c8922732,call,excluded,"synthetic demo call, not a real caller"
+ef9151cfb72b,call,excluded,"synthetic demo call, not a real caller"
+66a76cfb797d,call,excluded,"synthetic demo call, not a real caller"
+c1eea3faf86c,call,excluded,voice provider out of credit during the call (12 Sep outage)
+ca050d7fb932,call,excluded,"synthetic demo call, not a real caller"
+b2ee6bcae7f7,call,excluded,"synthetic demo call, not a real caller"
+139228fc2753,call,excluded,"synthetic demo call, not a real caller"
+7a2bc2788090,call,excluded,"synthetic demo call, not a real caller"

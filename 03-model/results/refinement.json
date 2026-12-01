@@ -1,0 +1,277 @@
+{
+  "params": {
+    "features": "word_1_2",
+    "C": 16
+  },
+  "cv_pr_auc": 0.9216,
+  "val_pr_auc_ensemble_v2": 0.9616,
+  "val_pr_auc_ensemble_v1": 0.9606,
+  "threshold": 0.34,
+  "adopted": true,
+  "test_id": {
+    "ensemble_v2": {
+      "recall": 1.0,
+      "precision": 0.773,
+      "f1": 0.872,
+      "f2": 0.944,
+      "missed": 0,
+      "false_alarms": 10,
+      "tp": 34,
+      "tn": 10,
+      "pr_auc": 0.956
+    },
+    "hybrid_v2": {
+      "recall": 1.0,
+      "precision": 0.773,
+      "f1": 0.872,
+      "f2": 0.944,
+      "missed": 0,
+      "false_alarms": 10,
+      "tp": 34,
+      "tn": 10,
+      "pr_auc": 1.0
+    }
+  },
+  "challenge": {
+    "ensemble_v2": {
+      "recall": 0.953,
+      "precision": 0.641,
+      "f1": 0.766,
+      "f2": 0.869,
+      "missed": 2,
+      "false_alarms": 23,
+      "tp": 41,
+      "tn": 26,
+      "pr_auc": 0.839
+    },
+    "hybrid_v2": {
+      "recall": 0.953,
+      "precision": 0.631,
+      "f1": 0.759,
+      "f2": 0.865,
+      "missed": 2,
+      "false_alarms": 24,
+      "tp": 41,
+      "tn": 25,
+      "pr_auc": 0.818
+    },
+    "by_language_v2": {
+      "en": 51,
+      "es": 15
+    },
+    "by_category_v2": {
+      "claim": 6,
+      "co": 7,
+      "fire": 10,
+      "gas": 9,
+      "hard_negative": 14,
+      "person": 9,
+      "routine": 11
+    },
+    "tradeoff": [
+      {
+        "threshold": 0.2,
+        "recall": 1.0,
+        "precision": 0.531,
+        "f1": 0.694,
+        "f2": 0.85,
+        "missed": 0,
+        "false_alarms": 38,
+        "tp": 43,
+        "tn": 11
+      },
+      {
+        "threshold": 0.3,
+        "recall": 0.977,
+        "precision": 0.6,
+        "f1": 0.743,
+        "f2": 0.868,
+        "missed": 1,
+        "false_alarms": 28,
+        "tp": 42,
+        "tn": 21
+      },
+      {
+        "threshold": 0.4,
+        "recall": 0.953,
+        "precision": 0.683,
+        "f1": 0.796,
+        "f2": 0.884,
+        "missed": 2,
+        "false_alarms": 19,
+        "tp": 41,
+        "tn": 30
+      },
+      {
+        "threshold": 0.5,
+        "recall": 0.93,
+        "precision": 0.741,
+        "f1": 0.825,
+        "f2": 0.885,
+        "missed": 3,
+        "false_alarms": 14,
+        "tp": 40,
+        "tn": 35
+      },
+      {
+        "threshold": 0.6,
+        "recall": 0.907,
+        "precision": 0.796,
+        "f1": 0.848,
+        "f2": 0.882,
+        "missed": 4,
+        "false_alarms": 10,
+        "tp": 39,
+        "tn": 39
+      },
+      {
+        "threshold": 0.7,
+        "recall": 0.86,
+        "precision": 0.841,
+        "f1": 0.851,
+        "f2": 0.856,
+        "missed": 6,
+        "false_alarms": 7,
+        "tp": 37,
+        "tn": 42
+      },
+      {
+        "threshold": 0.8,
+        "recall": 0.837,
+        "precision": 0.837,
+        "f1": 0.837,
+        "f2": 0.837,
+        "missed": 7,
+        "false_alarms": 7,
+        "tp": 36,
+        "tn": 42
+      }
+    ]
+  },
+  "top_words_v2": {
+    "toward_emergency": [
+      [
+        "smell",
+        3.17
+      ],
+      [
+        "co",
+        2.82
+      ],
+      [
+        "coming",
+        2.57
+      ],
+      [
+        "huele",
+        2.53
+      ],
+      [
+        "beeping",
+        2.4
+      ],
+      [
+        "alarm",
+        2.37
+      ],
+      [
+        "smells",
+        2.14
+      ],
+      [
+        "wake",
+        2.14
+      ],
+      [
+        "outlet",
+        2.08
+      ],
+      [
+        "burning",
+        2.05
+      ],
+      [
+        "smoke coming",
+        1.97
+      ],
+      [
+        "can wake",
+        1.97
+      ],
+      [
+        "hay",
+        1.82
+      ],
+      [
+        "emergencia",
+        1.75
+      ],
+      [
+        "basement",
+        1.72
+      ]
+    ],
+    "toward_routine": [
+      [
+        "thermostat",
+        -4.23
+      ],
+      [
+        "needs",
+        -3.41
+      ],
+      [
+        "isn",
+        -3.19
+      ],
+      [
+        "return not",
+        -3.03
+      ],
+      [
+        "last",
+        -2.91
+      ],
+      [
+        "smoke fire",
+        -2.64
+      ],
+      [
+        "want",
+        -2.57
+      ],
+      [
+        "pita creo",
+        -2.44
+      ],
+      [
+        "air",
+        -2.29
+      ],
+      [
+        "thermostat unresponsive",
+        -2.27
+      ],
+      [
+        "won",
+        -2.27
+      ],
+      [
+        "cooling",
+        -2.26
+      ],
+      [
+        "furnace won",
+        -2.17
+      ],
+      [
+        "low",
+        -2.07
+      ],
+      [
+        "set",
+        -2.07
+      ]
+    ]
+  }
+}
